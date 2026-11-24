@@ -4,10 +4,10 @@ def parse_args():
     parser = argparse.ArgumentParser(description="Split BAM file by reference number")
     parser.add_argument('-i','--input', help='Input FASTA file to be split', required=True)
     parser.add_argument('-o','--output', help='Output prefix, no number or extension.', required=True)
-    parser.add_argument('-s','--size', help="Target chunk size (Megabytes)", required=True)
+    parser.add_argument('-s','--size', help="Target chunk size (Megabytes)", required=True, type=float)
     return parser.parse_args()
 
-def split_fasta_by_size(input_file, output_prefix="split_fasta_size", target_size_mb=1000):
+def split_fasta_by_size(input_file, output_prefix="split_fasta_size", target_size_mb=1000.0):
     target_size_bytes = target_size_mb * 1024 * 1024  # Convert MB to bytes
     current_entries_buffer = []
     current_buffer_size = 0
