@@ -1,5 +1,5 @@
 # Bowtie2 Split
-Our methods for running Bowtie2 on a lot of samples using a very large database such as NCBI CoreNT. 
+Our methods for running Bowtie2 on a lot of samples using a very large database such as the NCBI's core_nt. 
 
 It should be noted here that our processing machine for this project has 2x Intel Xeon Gold 5218 (16 core) CPUs, and 1024GB of memory. The examples below are scaled to a machine of that capacity, but the same methods could be used on a much less capable machine with some adjustment. 
 
